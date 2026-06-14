@@ -1,0 +1,12 @@
+.*
+*.cmd
+*.ko
+*.mod
+*.mod.c
+*.o
+Module.symvers
+modules.order
+!/README.md
+!/Makefile
+!/uptime_lkm.c
+!/.gitignore
